@@ -1,6 +1,7 @@
 # chara-test
 自作3Dキャラを、スマホのブラウザで動かして速さを測るためのテスト置き場です。Godot 4.7.2 の書き出しだけを置いています。
 
+- `v45/`: the version before the hair was cut from the drawn head sheet and the collarbone followed the arm
 - `v44/`: the version before the hair was drawn anew from the head sheet
 - `v43/`: the version before the figure was refitted to the second body drawing
 - `v42/`: the version before the hair was redrawn as Bezier curves
