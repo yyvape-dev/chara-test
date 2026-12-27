@@ -1,6 +1,7 @@
 # chara-test
 自作3Dキャラを、スマホのブラウザで動かして速さを測るためのテスト置き場です。Godot 4.7.2 の書き出しだけを置いています。
 
+- `v37/`: the version before the shoulder joint was moved
 - `v36/`: the version before the figure was measured against the Mixamo mannequin
 - `v35/`: the version before the Mixamo jab and kicks
 - `v34/`: the version before the trunk and the see-through enemies
