@@ -1,6 +1,7 @@
 # chara-test
 自作3Dキャラを、スマホのブラウザで動かして速さを測るためのテスト置き場です。Godot 4.7.2 の書き出しだけを置いています。
 
+- `v41/`: the version before the figure was taken from the five-view drawing
 - `v40/`: the version before the trunk was reshaped and the check wear was cut smaller
 - `v39/`: the version before the waist and hips were reshaped
 - `v38/`: the version before the shoulders were sloped and the body-check wear was added
