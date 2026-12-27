@@ -1,6 +1,7 @@
 # chara-test
 自作3Dキャラを、スマホのブラウザで動かして速さを測るためのテスト置き場です。Godot 4.7.2 の書き出しだけを置いています。
 
+- `trial/`: trial, Lily's head on the body of "Vita" (VRoid Project sample model, CC0 1.0) with its own outfit
 - `v47/`: the version before the designed body form (bone lengths and part thickness only)
 - `v46/`: the version before the body went back to the clean anatomy (no slice fitting) and the hair to version 42
 - `v45/`: the version before the hair was cut from the drawn head sheet and the collarbone followed the arm
