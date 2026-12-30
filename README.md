@@ -1,7 +1,8 @@
 # chara-test
 自作3Dキャラを、スマホのブラウザで動かして速さを測るためのテスト置き場です。Godot 4.7.2 の書き出しだけを置いています。
 
-- root: version 49, the new body, clothes and light models in the game
+- root: version 50, stand, guard, walk, hook and two kicks from Mixamo, cheaper shade on the skin
+- `v49/`: the new body, clothes and light models in the game
 - `v48/`: the version before the new body and clothes
 - `trial/`: trial, Lily's head on the body of "Vita" (VRoid Project sample model, CC0 1.0) with its own outfit
 - `v47/`: the version before the designed body form (bone lengths and part thickness only)
@@ -18,10 +19,12 @@ Jab and kicks: animations from Mixamo (Adobe), retargeted and edited; only the b
 
 Body form: shaped after "Vita" (VRoid Project sample model, CC0 1.0), laid onto our own mesh.
 
-## Version 49 (root)
+## Version 49 and 50
 
 3Dモデル: anime-body（モデルデータ利用条件 1.0）
 https://github.com/aigamedev916/anime-body
 
 Terms: https://github.com/aigamedev916/anime-body/blob/main/LICENSE-MODEL.ja.md
 The body is built into the game (changed in shape, packed and encrypted). It is not offered as model data: please do not extract it. Clothes, hair and face are our own work.
+
+Motion in version 50: stand, guard, walk, jab, hook and kicks are edited from Mixamo (Adobe) and packed into the game; the original files are not in this repository.
